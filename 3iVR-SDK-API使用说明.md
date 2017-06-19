@@ -40,11 +40,10 @@ Unity对VR开发的支持可以方便我们：
 --------
 
 需要Unity 5.4.5及以上版本。在安装Unity时确认已经选取"Android Build
-Support"组件（默认是已经选取）。如果这是首次在Unity下开发Android应用，请按照官方指南设置Unity的Android
-SDK（<https://docs.unity3d.com/Manual/android-sdksetup.html>）。
+Support"组件（默认是已经选取）。如果这是首次在Unity下开发Android应用，请按照官方指南设置Unity的[Setup Android
+SDK](https://docs.unity3d.com/Manual/android-sdksetup.html)。
 
-下载3iVR SDK for
-Unity（<https://github.com/3ivr/3ivr-unity-sdk>）。包括SDK和demo程序。
+下载[3iVR SDK for Unity](https://github.com/3ivr/3ivr-unity-sdk)。包括SDK和demo程序。
 
 当然你还需要Android手机和3i手柄。
 
