@@ -44,7 +44,7 @@ Support"组件（默认是已经选取）。如果这是首次在Unity下开发A
 SDK（<https://docs.unity3d.com/Manual/android-sdksetup.html>）。
 
 下载3iVR SDK for
-Unity（https://github.com/3ivr/3ivr-unity-sdk）。包括SDK和demo程序。
+Unity（<https://github.com/3ivr/3ivr-unity-sdk>）。包括SDK和demo程序。
 
 当然你还需要Android手机和3i手柄。
 
@@ -78,28 +78,27 @@ Unity（https://github.com/3ivr/3ivr-unity-sdk）。包括SDK和demo程序。
 
 示例场景
 --------
+  Assets\>I3VRSDK\>Scene\>Main.unity
 
-1.  Assets\>I3VRSDK\>Scene\>Main.unity
+1.  按钮状态显示，触摸点触点位置，触摸板手势触发。
 
-2.  按钮状态显示，触摸点触点位置，触摸板手势触发。
+2.  按钮检测到ButtonDown切换绿色，检测到ButtonUp切换红色。
 
-3.  按钮检测到ButtonDown切换绿色，检测到ButtonUp切换红色。
+3.  触摸点检测到TouchDown，显示绿点，并显示对应的触点位置。检测到TouchUp时隐藏。
 
-4.  触摸点检测到TouchDown，显示绿点，并显示对应的触点位置。检测到TouchUp时隐藏。
+4.  触摸手势触发会显示对应手势箭头(左划，右划，上划，下划，在显示0.1S后隐藏)。
 
-5.  触摸手势触发会显示对应手势箭头(左划，右划，上划，下划，在显示0.1S后隐藏)。
+5.  手柄实时姿态展示。
 
-6.  手柄实时姿态展示。
+6.  Rotation，Gyro，Accele，Touch Pos对应API读数显示。
 
-7.  Rotation，Gyro，Accele，Touch Pos对应API读数显示。
+  Assets\>I3VRSDK\>Scene\>TestButton.unity
 
-8.  Assets\>I3VRSDK\>Scene\>TestButton.unity
+1.  UGUI-Button触发展示。
 
-9.  UGUI-Button触发展示。
+2. Arm Model 手臂模型展示。
 
-10. Arm Model 手臂模型展示。
-
-11. 激光光标与按钮提醒展示。
+3. 激光光标与按钮提醒展示。
 
 发布设置
 --------
